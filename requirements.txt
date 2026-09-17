@@ -1,0 +1,6 @@
+numpy
+pandas
+jupyter
+gspread
+gspread-dataframe
+pytz
