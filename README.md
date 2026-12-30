@@ -56,22 +56,13 @@ This changed the task from **building one workable schedule** to **choosing the 
 
 Candidate 2 ranks lower mainly because it includes one absent member, a 10-point penalty at the demo's conflict weight of 90. Results vary from run to run because the search is random.
 
-## 4. Limitations and Next Steps
-
-| Limitation | Possible improvement |
-|---|---|
-| Random search does not guarantee the best schedule | Use an optimization solver and compare the results |
-| A member may still be booked in two rooms (penalized, not banned) | Make this rule optional |
-| Time saved was not formally measured | Record planning time before and after |
-| Four time slots and up to four rooms are fixed in the code | Move them to the input sheet |
-
-## 5. My Role and Use of AI
+## 4. My Role and Use of AI
 
 - **Me:** defined the problem, constraints, scoring criteria and program structure, and ran the tool in practice
 - **Claude:** assisted with writing the Python code
 - **Codex:** helped prepare the public version (removed personal data, added the fictional demo and documentation)
 
-## 6. Try It
+## 5. Try It
 
 1. Upload `scheduler_demo.ipynb` to Google Colab
 2. Run all cells from top to bottom
@@ -84,4 +75,4 @@ No sign-in to Google Sheets or input file is needed.
 | `scheduler_colab.ipynb` | Original Google Sheets version, with personal data removed |
 | `requirements.txt` | Python packages |
 
-To use your own data in Google Sheets, see the [setup guide (Korean)](README.ko.md#7-google-sheets로-직접-사용하기). No real member data is included in this repository.
+To use your own data in Google Sheets, see the [setup guide (Korean)](README.ko.md#6-google-sheets로-직접-사용하기). No real member data is included in this repository.
